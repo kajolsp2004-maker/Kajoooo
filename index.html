@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hearts-background"></div>
+
+    <div class="container">
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <h1 class="title">Hey babyyyy 😘</h1>
+            <p class="subtitle">Oru sambavam varunundu.....</p>
+            <p class="hint">Athinu munne baby kku enne nallonam ariyo ennu nokattee 😏</p>
+            <button class="btn" onclick="startQuiz()">pluck</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+            </div>
+            <p class="question-counter">Question <span id="current-question">1</span> of <span id="total-questions">5</span></p>
+            <h2 class="question" id="question-text"></h2>
+            <div class="options" id="options-container"></div>
+        </div>
+
+        <!-- Success Screen -->
+        <div id="success-screen" class="screen">
+            <div class="celebration">
+                <h1 class="success-title">You Did It!</h1>
+                <div class="heart-animation">❤️</div>
+                <p class="success-message">Sho baby kku enne pati ellaam ariyaam 😚🫣</p>
+                <h2 class="valentine-question">Will You Be My Valentine?</h2>
+                <div class="response-buttons">
+                    <button class="btn yes-btn" onclick="sayYes()">Yesssss!</button>
+                    <button class="btn no-btn" id="no-btn">NO</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Final Screen -->
+        <div id="final-screen" class="screen">
+            <div class="final-celebration">
+                <h1 class="final-title">Yay!</h1>
+                <div class="hearts-shower"></div>
+                <p class="final-message">I'm so happy! Can't wait to spend Valentine's Day with you!</p>
+                <p class="extra-message">babykku eni thudikka thudikka pluckal 🤭</p>
+                <p class="love-text">I LoVe YoU Babyyyyyy 🥹❤️🫂</p>
+                <p class="small-text">i will always love you and will be there with you forever 🥹❤️🫂</p>
+                <div class="floating-hearts">
+                    <span>❤️</span><span>💕</span><span>💖</span><span>💗</span><span>❤️</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wrong Answer Screen -->
+        <div id="wrong-screen" class="screen">
+            <h1 class="wrong-title">🥺</h1>
+            <p class="wrong-message">Babykku enne pati onnum arinjoodaaa..... 😭</p>
+            <p class="wrong-hint">Haa pottee namukku onnum koodee nokkaamee..... 🫂</p>
+            <button class="btn" onclick="restartQuiz()">once more pluckkkkkk 😉</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
